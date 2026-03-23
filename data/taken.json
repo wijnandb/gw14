@@ -1,0 +1,1160 @@
+{
+  "gebieden": [
+    {
+      "naam": "Kelder",
+      "ruimtes": [
+        {
+          "id": "-1.1",
+          "naam": "Hal (kelder)",
+          "taken": []
+        },
+        {
+          "id": "-1.2",
+          "naam": "Opslag",
+          "taken": []
+        },
+        {
+          "id": "-1.3",
+          "naam": "Technische ruimte",
+          "taken": []
+        },
+        {
+          "id": "-1.4",
+          "naam": "Wijnkelder",
+          "taken": []
+        },
+        {
+          "id": "-1.5",
+          "naam": "Provisie",
+          "taken": []
+        }
+      ]
+    },
+    {
+      "naam": "Begane grond",
+      "ruimtes": [
+        {
+          "id": "0.1",
+          "naam": "Hal",
+          "taken": [
+            {
+              "omschrijving": "Haard werkt nog niet",
+              "tags": [
+                "haard"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Deurbel werkt niet",
+              "tags": [
+                "elektra"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "0.2",
+          "naam": "Keuken",
+          "taken": [
+            {
+              "omschrijving": "Vloer is verkleurd (waarschijnlijk door kleed), uitzoeken",
+              "tags": [
+                "vloer",
+                "britta"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Afspraak met Boffi keukens: kosten andere kleur frontjes",
+              "tags": [
+                "keuken",
+                "boffi"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Inductie koken uitzoeken",
+              "tags": [
+                "keuken",
+                "boffi"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Afzuigkap of downdraft uitzoeken",
+              "tags": [
+                "keuken",
+                "boffi"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Meubelmaker bar aan bestaand keukenblok",
+              "tags": [
+                "keuken",
+                "meubelmaker"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Britta zoekt meubelmaker",
+              "tags": [
+                "keuken",
+                "britta"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "0.3",
+          "naam": "Woonkeuken (bijkeuken)",
+          "taken": [
+            {
+              "omschrijving": "Andere kleur kastdeuren (spuiten niet mogelijk)",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Andere planken boven aanrecht",
+              "tags": [
+                "keuken",
+                "boffi"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "0.4",
+          "naam": "Eetkamer",
+          "taken": [
+            {
+              "omschrijving": "Grote tafel (is besteld)",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Eetkamerstoelen uitzoeken",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Window seat maken",
+              "tags": [
+                "meubels",
+                "meubelmaker"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "0.5",
+          "naam": "Portaal",
+          "taken": []
+        },
+        {
+          "id": "0.6",
+          "naam": "Garderobe",
+          "taken": []
+        },
+        {
+          "id": "0.7",
+          "naam": "Toilet BG",
+          "taken": []
+        },
+        {
+          "id": "0.8",
+          "naam": "Werkkamer",
+          "taken": [
+            {
+              "omschrijving": "Radiator krijgt het niet warm, uitzoeken",
+              "tags": [
+                "verwarming"
+              ],
+              "status": "done"
+            },
+            {
+              "omschrijving": "Vloer schoonmaken en schuren",
+              "tags": [
+                "vloer"
+              ],
+              "status": "done"
+            },
+            {
+              "omschrijving": "Behangen",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Luidspreker",
+              "tags": [
+                "muziek"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "0.9",
+          "naam": "Zitkamer (woonkamer)",
+          "taken": [
+            {
+              "omschrijving": "Verwarming kan het niet aan",
+              "tags": [
+                "verwarming"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Haard: schoorsteen vegen",
+              "tags": [
+                "haard",
+                "schoorsteenveger"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Haard: vonkenvanger aanwezig? Controleren",
+              "tags": [
+                "haard"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "0.10",
+          "naam": "Serre",
+          "taken": []
+        },
+        {
+          "id": "0.11",
+          "naam": "Salon",
+          "taken": [
+            {
+              "omschrijving": "Schilderen",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Haard binnenwerk nakijken",
+              "tags": [
+                "haard"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Verlichting uitzoeken",
+              "tags": [
+                "verlichting"
+              ],
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "naam": "Eerste verdieping",
+      "ruimtes": [
+        {
+          "id": "1.1",
+          "naam": "Corridor (gang)",
+          "taken": []
+        },
+        {
+          "id": "1.2",
+          "naam": "Slaapkamer ouders",
+          "taken": [
+            {
+              "omschrijving": "Ander behang",
+              "tags": [
+                "behang"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Schilderen",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Gashaard werkt niet, na laten kijken",
+              "tags": [
+                "haard"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "1.3",
+          "naam": "Badkamer ouders",
+          "taken": [
+            {
+              "omschrijving": "Sjartec maakt offerte",
+              "tags": [
+                "sanitair",
+                "sjartec"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Kastdeuren andere kleur spuiten?",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Afspraak Toine: badkamer bekijken",
+              "tags": [
+                "sanitair",
+                "toine"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Andere kleur frontjes",
+              "tags": [
+                "sanitair",
+                "toine"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "1.4",
+          "naam": "Douche ouders",
+          "taken": []
+        },
+        {
+          "id": "1.5",
+          "naam": "Toilet 1",
+          "taken": []
+        },
+        {
+          "id": "1.6",
+          "naam": "Kofferruimte",
+          "taken": []
+        },
+        {
+          "id": "1.7",
+          "naam": "Walk-in closet",
+          "taken": [
+            {
+              "omschrijving": "Radiator nog geschikt? Uitzoeken",
+              "tags": [
+                "verwarming",
+                "britta",
+                "jacques"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Kast om radiator: repareren, ontbrekende houtjes",
+              "tags": [
+                "meubels",
+                "meubelmaker"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "1.8",
+          "naam": "Slaapkamer 2",
+          "taken": []
+        },
+        {
+          "id": "1.9",
+          "naam": "Badkamer 2",
+          "taken": []
+        },
+        {
+          "id": "1.10",
+          "naam": "Waskamer",
+          "taken": []
+        },
+        {
+          "id": "1.11",
+          "naam": "Wissel garderobe",
+          "taken": []
+        },
+        {
+          "id": "1.12",
+          "naam": "Toilet 2",
+          "taken": []
+        },
+        {
+          "id": "1.13",
+          "naam": "Slaapkamer 3 (logeerkamer)",
+          "taken": []
+        },
+        {
+          "id": "1.14",
+          "naam": "Badkamer 3",
+          "taken": []
+        },
+        {
+          "id": "1.15",
+          "naam": "Slaapkamer 4",
+          "taken": []
+        },
+        {
+          "id": "1.16",
+          "naam": "Badkamer 4",
+          "taken": []
+        },
+        {
+          "id": "1.B1",
+          "naam": "Balkon ouders",
+          "taken": [
+            {
+              "omschrijving": "Bistro setje aanschaffen",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Ligstoel aanschaffen",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Mogelijkheid kleren buiten drogen",
+              "tags": [
+                "inrichting"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "1.DT",
+          "naam": "Dakterras",
+          "taken": [
+            {
+              "omschrijving": "Schoonmaken: anti-alg, schrobben",
+              "tags": [
+                "schoonmaken"
+              ],
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "naam": "Tuin",
+      "ruimtes": [
+        {
+          "id": "T.1",
+          "naam": "Schuurtjes",
+          "taken": []
+        },
+        {
+          "id": "T.2",
+          "naam": "Trampoline",
+          "taken": []
+        },
+        {
+          "id": "T.3",
+          "naam": "Swing",
+          "taken": [
+            {
+              "omschrijving": "Schoonmaken",
+              "tags": [
+                "schoonmaken"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "T.4",
+          "naam": "Schommels / ringen",
+          "taken": []
+        },
+        {
+          "id": "T.5",
+          "naam": "Tuinhut",
+          "taken": [
+            {
+              "omschrijving": "Schoonmaken",
+              "tags": [
+                "schoonmaken"
+              ],
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "naam": "Bijgebouw",
+      "ruimtes": [
+        {
+          "id": "B.1",
+          "naam": "Garage",
+          "taken": []
+        },
+        {
+          "id": "B.2",
+          "naam": "Gastenverblijf",
+          "taken": [
+            {
+              "omschrijving": "Trap schrobben",
+              "tags": [
+                "schoonmaken"
+              ],
+              "status": "done"
+            },
+            {
+              "omschrijving": "Mat op bordes: zwarte gatenmat aanschaffen",
+              "tags": [
+                "inrichting"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "TV uit werkkamer verplaatsen",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "TV-kastje regelen",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Servies aanschaffen",
+              "tags": [
+                "inrichting"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Bestek aanschaffen",
+              "tags": [
+                "inrichting"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Pannen aanschaffen",
+              "tags": [
+                "inrichting"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Handdoeken aanschaffen",
+              "tags": [
+                "inrichting"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Raambekleding in orde maken",
+              "tags": [
+                "raambekleding"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Kleed regelen",
+              "tags": [
+                "meubels"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Spullen uit opslag: bed naar OZ5",
+              "tags": [
+                "verhuizing"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Spullen uit opslag: bank naar Gooweg",
+              "tags": [
+                "verhuizing"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Spullen uit opslag: TV-kastje uit Amsterdam",
+              "tags": [
+                "verhuizing"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Spullen uit opslag: kleed uit woonkamer Amsterdam",
+              "tags": [
+                "verhuizing"
+              ],
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "naam": "Wellness",
+      "ruimtes": [
+        {
+          "id": "W.1",
+          "naam": "Sauna",
+          "taken": [
+            {
+              "omschrijving": "Nieuwe rand om glazen deur ter afsluiting",
+              "tags": [
+                "sanitair",
+                "sjartec",
+                "qualitypools"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "W.2",
+          "naam": "Douches (wellness)",
+          "taken": [
+            {
+              "omschrijving": "Thermostaatkranen werken niet helemaal goed",
+              "tags": [
+                "sanitair",
+                "sjartec"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "W.3",
+          "naam": "Stoombad",
+          "taken": [
+            {
+              "omschrijving": "Bankje heeft scheuren, repareren",
+              "tags": [
+                "reparatie",
+                "jacques",
+                "hbbouw"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "W.4",
+          "naam": "Toilet (wellness)",
+          "taken": []
+        },
+        {
+          "id": "W.5",
+          "naam": "Jacuzzi",
+          "taken": [
+            {
+              "omschrijving": "Uitzoeken: waar stel je de temperatuur in?",
+              "tags": [
+                "wellness",
+                "qualitypools"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "W.6",
+          "naam": "Zwembad",
+          "taken": [
+            {
+              "omschrijving": "Uitzoeken: wie heeft het in onderhoud?",
+              "tags": [
+                "wellness",
+                "qualitypools"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Uitzoeken: wat voor installatie?",
+              "tags": [
+                "wellness"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "W.7",
+          "naam": "Buitendouches",
+          "taken": [
+            {
+              "omschrijving": "Donkere plaat verwijderen",
+              "tags": [
+                "reparatie",
+                "jacques"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "W.8",
+          "naam": "Dompelbad",
+          "taken": []
+        }
+      ]
+    },
+    {
+      "naam": "Veranda",
+      "ruimtes": [
+        {
+          "id": "V.1",
+          "naam": "Veranda",
+          "taken": [
+            {
+              "omschrijving": "Haard nakijken: breuk, ernstig? Laten repareren?",
+              "tags": [
+                "haard",
+                "jacques"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Schoorsteen vegen",
+              "tags": [
+                "haard",
+                "schoorsteenveger"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Haardhout laten leveren",
+              "tags": [
+                "haard"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Plek om hout te stapelen maken",
+              "tags": [
+                "haard"
+              ],
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "naam": "Huisbreed",
+      "ruimtes": [
+        {
+          "id": "H.1",
+          "naam": "Verlichting",
+          "taken": [
+            {
+              "omschrijving": "Halogeen vervangen door LED",
+              "tags": [
+                "verlichting",
+                "modular"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Uitzetten bij Maretti of Modular",
+              "tags": [
+                "verlichting",
+                "modular"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.2",
+          "naam": "Alarm",
+          "taken": [
+            {
+              "omschrijving": "Bellen, contract overnemen?",
+              "tags": [
+                "alarm"
+              ],
+              "status": "done"
+            },
+            {
+              "omschrijving": "Uitzoeken of melding via WhatsApp mogelijk is",
+              "tags": [
+                "alarm"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Code wijzigen",
+              "tags": [
+                "alarm"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.3",
+          "naam": "Sleutels",
+          "taken": [
+            {
+              "omschrijving": "Nieuw certificaat aanvragen (PDF gedownload, invullen en naar dealer)",
+              "tags": [
+                "sleutels",
+                "slotenservice"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.4",
+          "naam": "Poort",
+          "taken": [
+            {
+              "omschrijving": "Hek: openen vanuit auto? Uitzoeken",
+              "tags": [
+                "poort"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Camera werkt niet: vervangen, repareren of zo laten?",
+              "tags": [
+                "poort",
+                "beveiliging"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Bel: doet de bel het? Testen",
+              "tags": [
+                "poort"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.5",
+          "naam": "Verwarming",
+          "taken": [
+            {
+              "omschrijving": "Inventariseren: waar vloerverwarming?",
+              "tags": [
+                "verwarming"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Inventariseren: waar radiatoren?",
+              "tags": [
+                "verwarming"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.6",
+          "naam": "Rieten kap",
+          "taken": [
+            {
+              "omschrijving": "Hangt samen met duurzaamheidsconcept",
+              "tags": [
+                "rieten-kap"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Bijsteken, offerte opvragen bij Jacques",
+              "tags": [
+                "rieten-kap",
+                "jacques"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Isoleren",
+              "tags": [
+                "rieten-kap",
+                "isolatie"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Brandwerende laag",
+              "tags": [
+                "rieten-kap"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.7",
+          "naam": "Raambekleding",
+          "taken": [
+            {
+              "omschrijving": "Britta inventariseert, maakt raambekledingsdocument",
+              "tags": [
+                "raambekleding",
+                "britta"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Uitzoeken: wat doen we met ophanging?",
+              "tags": [
+                "raambekleding"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.8",
+          "naam": "Schilderwerk",
+          "taken": [
+            {
+              "omschrijving": "Offerte opvragen bij Jacques",
+              "tags": [
+                "schilderwerk",
+                "jacques"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Alle ruimtes binnen",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Kleuren bepalen",
+              "tags": [
+                "schilderwerk"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.9",
+          "naam": "Vloeren",
+          "taken": [
+            {
+              "omschrijving": "Opschuren en in de was zetten",
+              "tags": [
+                "vloer"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.10",
+          "naam": "Hang en sluitwerk",
+          "taken": [
+            {
+              "omschrijving": "Andere deurkrukken",
+              "tags": [
+                "hang-en-sluitwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Andere scharnieren?",
+              "tags": [
+                "hang-en-sluitwerk"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Sloten/cilinders: alles op 1 sleutel, behalve bijgebouw",
+              "tags": [
+                "hang-en-sluitwerk",
+                "slotenservice"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.11",
+          "naam": "Audio",
+          "taken": [
+            {
+              "omschrijving": "Bang & Olufsen: contact met Brussee, Katwijk",
+              "tags": [
+                "audio",
+                "brussee"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.12",
+          "naam": "Waterontharder",
+          "taken": [
+            {
+              "omschrijving": "Uitzoeken: mogelijk en nodig?",
+              "tags": [
+                "water"
+              ],
+              "status": "open"
+            }
+          ]
+        },
+        {
+          "id": "H.13",
+          "naam": "Duurzaamheid",
+          "taken": [
+            {
+              "omschrijving": "Zonnepanelen",
+              "tags": [
+                "duurzaamheid"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Laadpaal?",
+              "tags": [
+                "duurzaamheid"
+              ],
+              "status": "open"
+            },
+            {
+              "omschrijving": "Dakisolatie",
+              "tags": [
+                "duurzaamheid",
+                "isolatie"
+              ],
+              "status": "open"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "contacten": [
+    {
+      "tag": "jacques",
+      "naam": "Jacques",
+      "contact": "",
+      "rol": "Aannemer / coordinator"
+    },
+    {
+      "tag": "britta",
+      "naam": "Britta",
+      "contact": "",
+      "rol": "Eigenaar, mede-beslisser"
+    },
+    {
+      "tag": "sjartec",
+      "naam": "Sjartec",
+      "contact": "",
+      "rol": "Sanitair, badkamers"
+    },
+    {
+      "tag": "qualitypools",
+      "naam": "Quality Pools",
+      "contact": "Jan van der Kruk, 06-29096317",
+      "rol": "Zwembad, jacuzzi, wellness"
+    },
+    {
+      "tag": "hbbouw",
+      "naam": "HB Bouw",
+      "contact": "",
+      "rol": "Bouw, reparatie"
+    },
+    {
+      "tag": "boffi",
+      "naam": "Boffi Keukens",
+      "contact": "",
+      "rol": "Keuken"
+    },
+    {
+      "tag": "toine",
+      "naam": "Toine",
+      "contact": "",
+      "rol": "Badkamers"
+    },
+    {
+      "tag": "modular",
+      "naam": "Modular",
+      "contact": "",
+      "rol": "Verlichting (LED)"
+    },
+    {
+      "tag": "vankesteren",
+      "naam": "Van Kesteren",
+      "contact": "",
+      "rol": "Schilderwerk"
+    },
+    {
+      "tag": "deschilders",
+      "naam": "De Schilders",
+      "contact": "",
+      "rol": "Schilderwerk"
+    },
+    {
+      "tag": "brussee",
+      "naam": "Brussee, Katwijk",
+      "contact": "",
+      "rol": "Audio (B&O)"
+    },
+    {
+      "tag": "slotenservice",
+      "naam": "Sloten Service",
+      "contact": "Fazantlaan 36, 0252-346017",
+      "rol": "Sloten, cilinders"
+    },
+    {
+      "tag": "schoorsteenveger",
+      "naam": "Schoorsteenveger",
+      "contact": "",
+      "rol": "Schoorsteen vegen"
+    },
+    {
+      "tag": "meubelmaker",
+      "naam": "Meubelmaker",
+      "contact": "",
+      "rol": "Maatwerk meubels"
+    }
+  ]
+}
